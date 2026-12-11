@@ -1,4 +1,5 @@
 # Smart Serve: Food Demand Prediction
+https://smart-serve-eqmk2duqsdb3eb7ubiuyzx.streamlit.app/
 
 **Cook what will sell.** Smart Serve predicts how many servings of each dish a restaurant, canteen or cafe should prepare on a given day, so less food is wasted and fewer customers leave unhappy.
 
